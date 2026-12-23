@@ -1,0 +1,214 @@
+{
+ "18.52,73.86": {
+  "latitude": 18.523726,
+  "longitude": 73.86876,
+  "generationtime_ms": 0.22,
+  "utc_offset_seconds": 19800,
+  "timezone": "Asia/Kolkata",
+  "timezone_abbreviation": "GMT+5:30",
+  "elevation": 562.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "relative_humidity_2m": "%",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-12-08T09:30",
+   "interval": 900,
+   "temperature_2m": 24.6,
+   "relative_humidity_2m": 52,
+   "wind_speed_10m": 5.4,
+   "weather_code": 1
+  },
+  "daily_units": {
+   "time": "iso8601",
+   "temperature_2m_max": "°C",
+   "temperature_2m_min": "°C",
+   "precipitation_probability_max": "%",
+   "wind_speed_10m_max": "km/h",
+   "weather_code": "wmo code"
+  },
+  "daily": {
+   "time": [
+    "2026-12-08"
+   ],
+   "temperature_2m_max": [
+    30.9
+   ],
+   "temperature_2m_min": [
+    17.8
+   ],
+   "precipitation_probability_max": [
+    5
+   ],
+   "wind_speed_10m_max": [
+    11.2
+   ],
+   "weather_code": [
+    2
+   ]
+  }
+ },
+ "25.57,91.88": {
+  "latitude": 25.5625,
+  "longitude": 91.875,
+  "generationtime_ms": 0.22,
+  "utc_offset_seconds": 19800,
+  "timezone": "Asia/Kolkata",
+  "timezone_abbreviation": "GMT+5:30",
+  "elevation": 1502.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "relative_humidity_2m": "%",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-12-08T09:30",
+   "interval": 900,
+   "temperature_2m": 14.2,
+   "relative_humidity_2m": 88,
+   "wind_speed_10m": 9.7,
+   "weather_code": 61
+  },
+  "daily_units": {
+   "time": "iso8601",
+   "temperature_2m_max": "°C",
+   "temperature_2m_min": "°C",
+   "precipitation_probability_max": "%",
+   "wind_speed_10m_max": "km/h",
+   "weather_code": "wmo code"
+  },
+  "daily": {
+   "time": [
+    "2026-12-08"
+   ],
+   "temperature_2m_max": [
+    17.4
+   ],
+   "temperature_2m_min": [
+    11.6
+   ],
+   "precipitation_probability_max": [
+    85
+   ],
+   "wind_speed_10m_max": [
+    18.4
+   ],
+   "weather_code": [
+    63
+   ]
+  }
+ },
+ "34.17,77.58": {
+  "latitude": 34.1875,
+  "longitude": 77.5625,
+  "generationtime_ms": 0.22,
+  "utc_offset_seconds": 19800,
+  "timezone": "Asia/Kolkata",
+  "timezone_abbreviation": "GMT+5:30",
+  "elevation": 3497.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "relative_humidity_2m": "%",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-12-08T09:30",
+   "interval": 900,
+   "temperature_2m": -6.4,
+   "relative_humidity_2m": 35,
+   "wind_speed_10m": 12.6,
+   "weather_code": 71
+  },
+  "daily_units": {
+   "time": "iso8601",
+   "temperature_2m_max": "°C",
+   "temperature_2m_min": "°C",
+   "precipitation_probability_max": "%",
+   "wind_speed_10m_max": "km/h",
+   "weather_code": "wmo code"
+  },
+  "daily": {
+   "time": [
+    "2026-12-08"
+   ],
+   "temperature_2m_max": [
+    1.8
+   ],
+   "temperature_2m_min": [
+    -11.3
+   ],
+   "precipitation_probability_max": [
+    null
+   ],
+   "wind_speed_10m_max": [
+    24.1
+   ],
+   "weather_code": [
+    73
+   ]
+  }
+ },
+ "49.49,0.11": {
+  "latitude": 49.5,
+  "longitude": 0.125,
+  "generationtime_ms": 0.22,
+  "utc_offset_seconds": 3600,
+  "timezone": "Europe/Paris",
+  "timezone_abbreviation": "GMT+1",
+  "elevation": 6.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "relative_humidity_2m": "%",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-12-08T05:00",
+   "interval": 900,
+   "temperature_2m": 9.1,
+   "relative_humidity_2m": 81,
+   "wind_speed_10m": 27.4,
+   "weather_code": 3
+  },
+  "daily_units": {
+   "time": "iso8601",
+   "temperature_2m_max": "°C",
+   "temperature_2m_min": "°C",
+   "precipitation_probability_max": "%",
+   "wind_speed_10m_max": "km/h",
+   "weather_code": "wmo code"
+  },
+  "daily": {
+   "time": [
+    "2026-12-08"
+   ],
+   "temperature_2m_max": [
+    11.2
+   ],
+   "temperature_2m_min": [
+    6.9
+   ],
+   "precipitation_probability_max": [
+    60
+   ],
+   "wind_speed_10m_max": [
+    38.5
+   ],
+   "weather_code": [
+    80
+   ]
+  }
+ }
+}

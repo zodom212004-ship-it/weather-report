@@ -1,0 +1,110 @@
+{
+ "pune": {
+  "results": [
+   {
+    "id": 1259229,
+    "name": "Pune",
+    "latitude": 18.51957,
+    "longitude": 73.85535,
+    "elevation": 554.0,
+    "feature_code": "PPL",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "population": 3124458,
+    "country": "India",
+    "admin1": "Maharashtra"
+   }
+  ],
+  "generationtime_ms": 0.18
+ },
+ "pune, india": {
+  "results": [
+   {
+    "id": 1259229,
+    "name": "Pune",
+    "latitude": 18.51957,
+    "longitude": 73.85535,
+    "elevation": 554.0,
+    "feature_code": "PPL",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "population": 3124458,
+    "country": "India",
+    "admin1": "Maharashtra"
+   }
+  ],
+  "generationtime_ms": 0.21
+ },
+ "shillong": {
+  "results": [
+   {
+    "id": 1256523,
+    "name": "Shillong",
+    "latitude": 25.56892,
+    "longitude": 91.88313,
+    "elevation": 1507.0,
+    "feature_code": "PPLA",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "population": 143229,
+    "country": "India",
+    "admin1": "Meghalaya"
+   }
+  ],
+  "generationtime_ms": 0.17
+ },
+ "leh": {
+  "results": [
+   {
+    "id": 3003796,
+    "name": "Le Havre",
+    "latitude": 49.49346,
+    "longitude": 0.10785,
+    "elevation": 5.0,
+    "feature_code": "PPLA3",
+    "country_code": "FR",
+    "timezone": "Europe/Paris",
+    "population": 185972,
+    "country": "France",
+    "admin1": "Normandy"
+   }
+  ],
+  "generationtime_ms": 0.19
+ },
+ "leh, india": {
+  "results": [
+   {
+    "id": 1264976,
+    "name": "Leh",
+    "latitude": 34.16504,
+    "longitude": 77.58402,
+    "elevation": 3502.0,
+    "feature_code": "PPL",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "population": 37475,
+    "country": "India",
+    "admin1": "Ladakh"
+   }
+  ],
+  "generationtime_ms": 0.22
+ },
+ "le havre": {
+  "results": [
+   {
+    "id": 3003796,
+    "name": "Le Havre",
+    "latitude": 49.49346,
+    "longitude": 0.10785,
+    "elevation": 5.0,
+    "feature_code": "PPLA3",
+    "country_code": "FR",
+    "timezone": "Europe/Paris",
+    "population": 185972,
+    "country": "France",
+    "admin1": "Normandy"
+   }
+  ],
+  "generationtime_ms": 0.16
+ }
+}
